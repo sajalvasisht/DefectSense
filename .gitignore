@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Large datasets
+data/*.zip
+data/*.xlsx
+data/*.xls
+data/*.parquet
+
+# Model files
+*.pkl
+*.joblib
+
+# Environment variables
+.env
