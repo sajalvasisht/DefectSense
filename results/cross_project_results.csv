@@ -1,0 +1,13 @@
+Model,Setting,ROC-AUC,Recall,Precision,F1
+Logistic Regression,KC1 -> KC1 (5-fold CV),0.677,0.568,0.393,0.463
+Logistic Regression,KC1 -> PC1 (cross-project),0.762,0.899,0.113,0.201
+Logistic Regression,PC1 -> PC1 (5-fold CV),0.824,0.614,0.2,0.301
+Logistic Regression,PC1 -> KC1 (cross-project),0.632,0.197,0.463,0.277
+SVM,KC1 -> KC1 (5-fold CV),0.668,0.486,0.439,0.456
+SVM,KC1 -> PC1 (cross-project),0.611,0.71,0.097,0.171
+SVM,PC1 -> PC1 (5-fold CV),0.795,0.671,0.19,0.295
+SVM,PC1 -> KC1 (cross-project),0.585,0.226,0.397,0.288
+Random Forest,KC1 -> KC1 (5-fold CV),0.675,0.416,0.45,0.429
+Random Forest,KC1 -> PC1 (cross-project),0.677,0.696,0.1,0.175
+Random Forest,PC1 -> PC1 (5-fold CV),0.824,0.443,0.254,0.314
+Random Forest,PC1 -> KC1 (cross-project),0.579,0.111,0.389,0.173
