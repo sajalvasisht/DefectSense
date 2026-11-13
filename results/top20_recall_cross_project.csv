@@ -1,0 +1,7 @@
+Model,KC1->KC1 (CV),PC1->KC1,PC1->PC1 (CV),KC1->PC1
+Logistic Regression,0.371,0.344,0.571,0.464
+SVM,0.375,0.293,0.571,0.188
+Random Forest,0.371,0.277,0.629,0.478
+Decision Tree,0.324,0.258,0.614,0.391
+Naive Bayes,0.352,0.334,0.443,0.435
+KNN,0.324,0.283,0.629,0.319
